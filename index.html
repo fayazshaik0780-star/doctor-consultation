@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Consultation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="login-box">
+
+            <aside class="login-visual">
+                <div class="visual-overlay">
+                    <span>CARE YOU CAN TRUST</span>
+                    <h2>Better health starts with a conversation.</h2>
+                    <p>Connect with trusted doctors and manage your care with confidence.</p>
+                </div>
+            </aside>
+
+            <div class="login-content">
+                <h1>HealthCare+</h1>
+                <p class="subtitle">Your Health, Our Priority</p>
+
+                <h2>Welcome Back!</h2>
+                <p>Please login to continue</p>
+
+                <div class="role-selection">
+                    <button id="patientBtn" class="active">
+                        Patient
+                    </button>
+
+                    <button id="doctorBtn">
+                        Doctor
+                    </button>
+                </div>
+
+                <form id="loginForm">
+
+                    <label>Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                    <label>Password</label>
+                    <div class="password-box">
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+                        <button type="button" id="togglePassword">
+                            Show
+                        </button>
+                    </div>
+
+                    <div class="form-options">
+                        <label>
+                            <input type="checkbox">
+                            Remember me
+                        </label>
+
+                        <a href="#">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="login-btn">
+                        Login
+                    </button>
+
+                </form>
+
+                <p class="register">
+                    Don't have an account?
+                    <a href="#">Register Now</a>
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
